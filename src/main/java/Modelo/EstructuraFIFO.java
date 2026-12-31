@@ -4,6 +4,7 @@
  */
 package Modelo;
 
+import java.util.ArrayList;
 import java.util.LinkedList;
 import java.util.Queue;
 
@@ -31,5 +32,9 @@ public class EstructuraFIFO implements EstructuraDeAdministracion{
         }
         referenciasFIFO.add(numPagina);
         return true;
+    }
+    
+    public ArrayList<Integer> obtenerMarcos(){
+        return new ArrayList<>(referenciasFIFO);
     }
 }

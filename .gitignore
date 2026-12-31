@@ -1,0 +1,14 @@
+# Maven
+/target/
+
+# NetBeans (configuración local)
+nbactions.xml
+nb-configuration.xml
+nbproject/private/
+
+# macOS
+.DS_Store
+
+# Archivos temporales y compilados sueltos
+*.class
+*.log
