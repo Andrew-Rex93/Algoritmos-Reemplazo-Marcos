@@ -4,6 +4,8 @@
 
 package main;
 
+import Controlador.Controlador;
+
 /**
  *
  * @author LAB_04
@@ -11,6 +13,6 @@ package main;
 public class ProyectoFundamentos_AdmMemoria {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        new Controlador();
     }
 }

@@ -2,7 +2,9 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JDialog.java to edit this template
  */
-package vistas.Nuevo;
+package Vista.nuevo;
+
+import javax.swing.JButton;
 
 /**
  *
@@ -17,6 +19,16 @@ public class DialogAnomaliaBelady extends javax.swing.JDialog {
         super(parent, modal);
         initComponents();
     }
+
+    public JButton getBtnNoAnomaliaBelady() {
+        return btnNoAnomaliaBelady;
+    }
+
+    public JButton getBtnSiAnomaliaBelady() {
+        return btnSiAnomaliaBelady;
+    }
+    
+    
 
     /**
      * This method is called from within the constructor to initialize the form.

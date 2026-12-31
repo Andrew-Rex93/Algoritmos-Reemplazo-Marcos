@@ -23,6 +23,7 @@ public class EstructuraLRU implements EstructuraDeAdministracion{
         this.cantidadMarcos = cantidadMarcos;
     }
 
+    @Override
     public boolean insertarPagina(int numPagina) {
         
         if (listaLRU.get(numPagina) != null) {
