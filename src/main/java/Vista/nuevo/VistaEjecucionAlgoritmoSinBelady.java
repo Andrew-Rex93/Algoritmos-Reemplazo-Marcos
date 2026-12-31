@@ -4,18 +4,55 @@
  */
 package Vista.nuevo;
 
+import javax.swing.JButton;
+import javax.swing.JTable;
+import javax.swing.JTextField;
+
 /**
  *
  * @author LAB_04
  */
-public class VistaEjecucionAlgotimoSinBelady extends javax.swing.JFrame {
+public class VistaEjecucionAlgoritmoSinBelady extends javax.swing.JFrame {
 
     /**
      * Creates new form VistaEjecucionDeAlgoritmo
      */
-    public VistaEjecucionAlgotimoSinBelady() {
+    public VistaEjecucionAlgoritmoSinBelady() {
         initComponents();
     }
+
+    public JButton getBtnIniciar() {
+        return btnIniciar;
+    }
+
+    public JButton getBtnParar() {
+        return btnParar;
+    }
+
+    public JTable getTblAlgoritmoEjecutado() {
+        return tblAlgoritmoEjecutado;
+    }
+
+    public JTextField getTxtMarcos() {
+        return txtMarcos;
+    }
+
+    public JTextField getTxtNumReferencias() {
+        return txtNumReferencias;
+    }
+
+    public JTextField getTxtReferencias() {
+        return txtReferencias;
+    }
+
+    public JTextField getTxtTotalAciertos() {
+        return txtTotalAciertos;
+    }
+
+    public JTextField getTxtTotalFallos() {
+        return txtTotalFallos;
+    }
+    
 
     /**
      * This method is called from within the constructor to initialize the form.
@@ -125,14 +162,6 @@ public class VistaEjecucionAlgotimoSinBelady extends javax.swing.JFrame {
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
                 .addContainerGap(18, Short.MAX_VALUE)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addComponent(jLabel6)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                        .addComponent(txtTotalAciertos, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addComponent(jLabel5)
-                        .addGap(26, 26, 26)
-                        .addComponent(txtTotalFallos, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
                         .addComponent(jScrollPane1)
                         .addGroup(jPanel1Layout.createSequentialGroup()
@@ -151,7 +180,16 @@ public class VistaEjecucionAlgotimoSinBelady extends javax.swing.JFrame {
                             .addGap(106, 106, 106)
                             .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                 .addComponent(btnIniciar, javax.swing.GroupLayout.PREFERRED_SIZE, 172, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addComponent(btnParar, javax.swing.GroupLayout.PREFERRED_SIZE, 172, javax.swing.GroupLayout.PREFERRED_SIZE)))))
+                                .addComponent(btnParar, javax.swing.GroupLayout.PREFERRED_SIZE, 172, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                    .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                        .addGroup(jPanel1Layout.createSequentialGroup()
+                            .addComponent(jLabel6)
+                            .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                            .addComponent(txtTotalAciertos))
+                        .addGroup(jPanel1Layout.createSequentialGroup()
+                            .addComponent(jLabel5)
+                            .addGap(26, 26, 26)
+                            .addComponent(txtTotalFallos, javax.swing.GroupLayout.PREFERRED_SIZE, 93, javax.swing.GroupLayout.PREFERRED_SIZE))))
                 .addGap(46, 46, 46))
         );
         jPanel1Layout.setVerticalGroup(
@@ -226,21 +264,27 @@ public class VistaEjecucionAlgotimoSinBelady extends javax.swing.JFrame {
                 }
             }
         } catch (ClassNotFoundException ex) {
-            java.util.logging.Logger.getLogger(VistaEjecucionAlgotimoSinBelady.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(VistaEjecucionAlgoritmoSinBelady.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (InstantiationException ex) {
-            java.util.logging.Logger.getLogger(VistaEjecucionAlgotimoSinBelady.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(VistaEjecucionAlgoritmoSinBelady.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (IllegalAccessException ex) {
-            java.util.logging.Logger.getLogger(VistaEjecucionAlgotimoSinBelady.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(VistaEjecucionAlgoritmoSinBelady.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (javax.swing.UnsupportedLookAndFeelException ex) {
-            java.util.logging.Logger.getLogger(VistaEjecucionAlgotimoSinBelady.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(VistaEjecucionAlgoritmoSinBelady.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         }
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
+        //</editor-fold>
         //</editor-fold>
         //</editor-fold>
 
         /* Create and display the form */
         java.awt.EventQueue.invokeLater(new Runnable() {
             public void run() {
-                new VistaEjecucionAlgotimoSinBelady().setVisible(true);
+                new VistaEjecucionAlgoritmoSinBelady().setVisible(true);
             }
         });
     }
