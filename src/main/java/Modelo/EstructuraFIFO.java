@@ -4,10 +4,32 @@
  */
 package Modelo;
 
+import java.util.LinkedList;
+import java.util.Queue;
+
 /**
  *
  * @author Estudiante
  */
-public class EstructuraFIFO {
+public class EstructuraFIFO implements EstructuraDeAdministracion{
     
+    private Queue<Integer> referenciasFIFO;
+    private int cantidadMarcos;
+    
+    public EstructuraFIFO(int cantidadMarcos) {
+        this.cantidadMarcos = cantidadMarcos;
+        this.referenciasFIFO = new LinkedList<>();
+    }
+
+    @Override
+    public boolean insertarPagina(int numPagina) {
+        if(referenciasFIFO.contains(numPagina)){
+            return false;
+        }
+        if (referenciasFIFO.size() >= cantidadMarcos) {
+            referenciasFIFO.poll();
+        }
+        referenciasFIFO.add(numPagina);
+        return true;
+    }
 }
