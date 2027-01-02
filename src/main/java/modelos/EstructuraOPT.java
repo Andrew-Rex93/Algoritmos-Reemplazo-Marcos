@@ -2,38 +2,45 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package Modelo;
+package modelos;
 
 import java.util.ArrayList;
 import java.util.List;
 
 /**
  *
- * @author Estudiante
+ * @author User
  */
-public class EstructuraOPT {
+public class EstructuraOPT implements EstructuraDeAdministracion{
     private final ArrayList<Integer> marcos;
     private final ArrayList<Integer> referencias;
     private final int cantidadMarcos;
     private int indice;
+    
+    private int cantidadFallos;
+    private int cantidadAciertos;
+    
 
     public EstructuraOPT(int cantidadMarcos, ArrayList<Integer> referencias) {
         this.marcos = new ArrayList<>(cantidadMarcos);
         this.referencias = new ArrayList<>(referencias);
         this.cantidadMarcos = cantidadMarcos;
         this.indice=-1;
+
     }
     
     public boolean insertarPagina(int numPagina){
         indice++;
         if (marcos.contains(numPagina)){
+            cantidadAciertos++;
             return false;
         }
-        if(marcos.size() >= cantidadMarcos){
+        cantidadFallos++;
+        if (marcos.size() >= cantidadMarcos) {
             marcos.set(getMarcoVictima(indice), numPagina);
-            return true;
+        } else {
+            marcos.add(numPagina);
         }
-        marcos.add(numPagina);
         return true;
     }
     
@@ -57,7 +64,18 @@ public class EstructuraOPT {
         return marcoVictima;
     }
 
-    public List<Integer> getMarcos() {
-        return List.copyOf(marcos);
+    @Override
+    public ArrayList<Integer> getMarcos() {
+        return marcos;
+    }
+
+    @Override
+    public int getTotalAciertos() {
+        return cantidadAciertos;
+    }
+
+    @Override
+    public int getTotalFallos() {
+        return cantidadFallos;
     }
 }

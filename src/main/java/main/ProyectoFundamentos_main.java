@@ -4,15 +4,16 @@
 
 package main;
 
-import Controlador.Controlador;
+import controlador.Controlador;
 
 /**
  *
- * @author LAB_04
+ * @author User
  */
-public class ProyectoFundamentos_AdmMemoria {
+public class ProyectoFundamentos_main {
 
     public static void main(String[] args) {
-        new Controlador();
+        Controlador controlador = new Controlador();
+        controlador.iniciarPrograma();
     }
 }
